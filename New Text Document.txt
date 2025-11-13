@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your nchong Plumbing Company</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: Inter, sans-serif; margin:0; background:#f5f7fa; color:#333; }
+    header { background:#0077b6; color:#fff; padding:20px; text-align:center; }
+    nav { background:#023e8a; padding:10px; text-align:center; }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:600; }
+    section { padding:40px 20px; max-width:1100px; margin:auto; }
+    h2 { color:#0077b6; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .card { background:#fff; border:1px solid #ddd; border-radius:8px; padding:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+    .card img { width:100%; border-radius:6px; }
+    footer { background:#023e8a; color:#fff; text-align:center; padding:20px; }
+    .btn { display:inline-block; background:#0077b6; color:#fff; padding:10px 20px; border-radius:6px; text-decoration:none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>nchong plumbing company</h1>
+  <p>Reliable plumbing services & quality materials</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#products">Materials</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>We are a trusted plumbing company based in Buea, providing top‑notch services and the latest plumbing materials to homeowners, contractors, and businesses.</p>
+</section>
+
+<section id="products">
+  <h2>Latest Plumbing Materials</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Pipe">
+      <h3>High‑Quality PVC Pipes</h3>
+      <p>Durable pipes for residential and commercial use.</p>
+      <p><strong>Price:</strong> $25 per unit</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Faucet">
+      <h3>Modern Faucets</h3>
+      <p>Stylish and water‑efficient faucets for kitchens and bathrooms.</p>
+      <p><strong>Price:</strong> $45 each</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Water Heater">
+      <h3>Water Heaters</h3>
+      <p>Energy‑saving heaters for reliable hot water supply.</p>
+      <p><strong>Price:</strong> $120</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Plumbing installation</li>
+    <li>Leak detection & repair</li>
+    <li>Bathroom & kitchen remodeling</li>
+    <li>24/7 emergency plumbing</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📍 Buea, Cameroon</p>
+  <p>📞 +237 670087256</p>
+  <p>✉️ info@yourplumbingcompany.com</p>
+  <form>
+    <input type="text" placeholder="Your Name" required style="padding:10px; width:100%; margin-bottom:10px;">
+    <input type="email" placeholder="Your Email" required style="padding:10px; width:100%; margin-bottom:10px;">
+    <textarea placeholder="Your Message" rows="5" required style="padding:10px; width:100%; margin-bottom:10px;"></textarea>
+    <button class="btn" type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Your Plumbing Company. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
